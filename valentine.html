@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>You’re My Favorite Catch 💙</title>
+
+<style>
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to bottom, #0077b6, #90e0ef);
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+  }
+
+  .card {
+    background: white;
+    padding: 40px;
+    border-radius: 25px;
+    text-align: center;
+    max-width: 420px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+    z-index: 2;
+  }
+
+  h1 {
+    color: #0077b6;
+  }
+
+  button {
+    background: #0096c7;
+    color: white;
+    border: none;
+    padding: 15px 28px;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 20px;
+  }
+
+  button:hover {
+    background: #023e8a;
+  }
+
+  .message {
+    display: none;
+    margin-top: 20px;
+    font-size: 17px;
+    color: #333;
+  }
+
+  .fish {
+    position: absolute;
+    font-size: 28px;
+    animation: swim 10s linear infinite;
+    opacity: 0.9;
+  }
+
+  @keyframes swim {
+    0% {
+      transform: translateX(-10vw);
+    }
+    100% {
+      transform: translateX(110vw);
+
