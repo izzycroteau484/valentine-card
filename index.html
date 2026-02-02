@@ -26,9 +26,7 @@
     z-index: 2;
   }
 
-  h1 {
-    color: #0077b6;
-  }
+  h1 { color: #0077b6; }
 
   button {
     background: #0096c7;
@@ -41,9 +39,7 @@
     margin-top: 20px;
   }
 
-  button:hover {
-    background: #023e8a;
-  }
+  button:hover { background: #023e8a; }
 
   .message {
     display: none;
@@ -60,9 +56,50 @@
   }
 
   @keyframes swim {
-    0% {
-      transform: translateX(-10vw);
-    }
-    100% {
-      transform: translateX(110vw);
+    0% { transform: translateX(-10vw); }
+    100% { transform: translateX(110vw); }
+  }
+</style>
+</head>
 
+<body>
+
+<div class="card">
+  <h1>You’re My Favorite Catch 🐟</h1>
+  <p>I’m totally hooked on you.</p>
+
+  <button onclick="showLove()">Reel in your Valentine 💙</button>
+
+  <div class="message" id="message">
+    Out of all the fish in the sea,
+    I’d still choose you every time.
+    <br><br>
+    Thanks for being my best adventure,
+    my calm waters, and my biggest catch.
+    <br><br>
+    I love you 🐠💙
+  </div>
+</div>
+
+<script>
+function showLove() {
+  document.getElementById("message").style.display = "block";
+
+  const fishies = ["🐟","🐠","🐡","🦈"];
+
+  for (let i = 0; i < 15; i++) {
+    const fish = document.createElement("div");
+    fish.className = "fish";
+    fish.textContent = fishies[Math.floor(Math.random() * fishies.length)];
+    fish.style.top = Math.random() * 100 + "vh";
+    fish.style.animationDuration = (Math.random() * 5 + 6) + "s";
+    fish.style.fontSize = (Math.random() * 20 + 20) + "px";
+
+    document.body.appendChild(fish);
+    setTimeout(() => fish.remove(), 10000);
+  }
+}
+</script>
+
+</body>
+</html>
